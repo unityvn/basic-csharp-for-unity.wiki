@@ -1,4 +1,4 @@
-# 1. Constructors (Hàm khởi tạo)
+# 1. Constructor (Hàm khởi tạo)
 - `Constructor` là một phương thức đặc biệt được sử dụng để khởi tạo các đối tượng. Ưu điểm của constructor là nó được gọi khi một đối tượng của lớp được tạo ra. Nó có thể được sử dụng để thiết lập các giá trị ban đầu cho các trường.
 
 Ví dụ tạo một hàm khởi tạo
