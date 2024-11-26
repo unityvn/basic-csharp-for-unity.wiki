@@ -8,4 +8,21 @@
 |Fruit|Apple<br>Banana<br>Mango|
 |Animal|Dog<br>Cat<br>Monkey|
 |Car|Toyota<br>BMW<br>Honda|
+|Cat|color<br>weight<br>sound|
 
+Trong thực tế, một con mèo là một đối tượng, nó có các thuộc tính như màu sắc của bộ lông, trọng lượng, tiếng kêu phát ra,... Các phương thức như chạy, kêu.
+
+# 2. Create a `class` (Tạo một lớp)
+- Sử dụng từ khóa `class` để tạo lớp.
+Ví dụ lớp có tên Cat và biến color
+```csharp
+class Cat
+{
+    string color = "white";
+}
+```
+```
+Lưu ý: Khi một biến được khai báo trực tiếp trong một lớp, nó thường được gọi là trường (hoặc thuộc tính).
+Không bắt buộc, nhưng tốt nhất là bắt đầu bằng chữ cái đầu tiên viết hoa khi đặt tên lớp. 
+Ngoài ra, tên tệp C# và lớp thường khớp nhau, vì nó giúp mã của chúng ta được tổ chức.
+```
