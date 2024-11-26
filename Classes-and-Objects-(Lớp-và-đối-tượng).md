@@ -51,3 +51,48 @@ class Cat
 Lưu ý: Lưu ý rằng chúng ta sử dụng cú pháp dấu chấm (.) để truy cập các biến/trường bên trong một lớp (myCat.color). 
 Bạn sẽ tìm hiểu thêm về các trường trong chương tiếp theo.
 ```
+
+# 4. Nhiều lớp và đối tượng
+## 4.1 Nhiều đối tượng
+- Bạn có thể tạo nhiều đối tượng trong một lớp.
+Ví dụ tạo hai đối tượng Cat
+```csharp
+class Cat
+{
+    string color = "white";
+    static void Main(string[] args)
+    {
+        Cat myCat1 = new Cat();
+        Cat myCat2 = new Cat();
+        Console.WriteLine(myCat1.color);  // result: white
+        Console.WriteLine(myCat2.color);  // result: white
+    }
+}
+```
+## 4.2 Sử dụng nhiều lớp
+- Bạn cũng có thể tạo một đối tượng của một lớp và truy cập nó trong một lớp khác. Điều này thường được sử dụng để tổ chức các lớp tốt hơn (một lớp có tất cả các trường và phương thức, trong khi lớp kia giữ Main()phương thức (mã sẽ được thực thi)).
+
+Ví dụ
+```csharp
+class Cat
+{
+   public string color = "white";
+}
+```
+```csharp
+class Program
+{
+  static void Main(string[] args)
+  {
+     Cat myCat = new Cat();
+     Console.WriteLine(myCat.color);  // result: white
+  }
+}
+```
+
+```
+Lưu ý: Bạn có thấy từ khóa `public` đứng đầu khi khai báo trường `color` không? 
+Nó là `access modifier` (trình sửa quyền truy cập) bạn sẽ được biết ở phần sau. 
+Từ khóa `public` chỉ định rằng trường `color` của `Cat` có thể truy cập được ở
+các lớp khác (theo ví dụ trên là lớp `Program`)
+```
