@@ -96,3 +96,7 @@ Nó là `access modifier` (trình sửa quyền truy cập) bạn sẽ được 
 Từ khóa `public` chỉ định rằng trường `color` của `Cat` có thể truy cập được ở
 các lớp khác (theo ví dụ trên là lớp `Program`)
 ```
+
+||Previous page|Next page|
+|--------|---------|---------|
+|[OOP page](https://github.com/unity-learn/basic-csharp-for-unity/wiki/C%23-OOP)|[Classed and Objects](https://github.com/unity-learn/basic-csharp-for-unity/wiki/Classes-and-Objects-(L%E1%BB%9Bp-v%C3%A0-%C4%91%E1%BB%91i-t%C6%B0%E1%BB%A3ng))|[Class members](https://github.com/unity-learn/basic-csharp-for-unity/wiki/Class-members-(Th%C3%A0nh-vi%C3%AAn-l%E1%BB%9Bp))|
