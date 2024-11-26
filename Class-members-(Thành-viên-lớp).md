@@ -116,3 +116,7 @@ class Program
    }
 }
 ```
+
+||Previous page|Next page|
+|--------|---------|---------|
+|[OOP page](https://github.com/unity-learn/basic-csharp-for-unity/wiki/C%23-OOP)|[Classed and Objects](https://github.com/unity-learn/basic-csharp-for-unity/wiki/Classes-and-Objects-(L%E1%BB%9Bp-v%C3%A0-%C4%91%E1%BB%91i-t%C6%B0%E1%BB%A3ng))|[Constructors](https://github.com/unity-learn/basic-csharp-for-unity/wiki/Constructors-(C%C3%A1c-h%C3%A0m-kh%E1%BB%9Fi-t%E1%BA%A1o))|
