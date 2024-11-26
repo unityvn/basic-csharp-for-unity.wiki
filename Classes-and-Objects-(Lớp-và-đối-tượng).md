@@ -26,3 +26,23 @@ Lưu ý: Khi một biến được khai báo trực tiếp trong một lớp, n�
 Không bắt buộc, nhưng tốt nhất là bắt đầu bằng chữ cái đầu tiên viết hoa khi đặt tên lớp. 
 Ngoài ra, tên tệp C# và lớp thường khớp nhau, vì nó giúp mã của chúng ta được tổ chức.
 ```
+
+# 3. Create an Object (Tạo một đối tượng)
+- Một đối tượng được tạo ra từ một lớp, Phía trên chúng ta đã có một lớp `Cat`, vì thế bây giờ chúng ta có thể tạo ra một đối tượng từ lớp này.
+- Sử dụng từ khóa `new` theo công thức sau: 
+
+`<tên class> <tên đối tượng> = new()` or `<tên class> <tên đối tượng> = new <tên class>()`
+
+Ví dụ tạo đối tượng có tên myCat và sử dụng nó để in giá trị color.
+
+```csharp
+class Cat
+{
+    string color = "white";
+    static void Main(string[] args)
+    {
+        Cat myCat = new Cat();
+        Console.WriteLine(myCat.color);  // result: white
+    }
+}
+```
