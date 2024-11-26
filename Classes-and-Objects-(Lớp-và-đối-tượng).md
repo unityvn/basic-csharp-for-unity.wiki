@@ -46,3 +46,7 @@ class Cat
     }
 }
 ```
+
+```
+Lưu ý: Lưu ý rằng chúng ta sử dụng cú pháp dấu chấm ( .) để truy cập các biến/trường bên trong một lớp ( myObj.color). Bạn sẽ tìm hiểu thêm về các trường trong chương tiếp theo.
+```
