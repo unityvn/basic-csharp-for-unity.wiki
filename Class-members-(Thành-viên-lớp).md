@@ -67,7 +67,7 @@ class Cat
 ```
 
 # 3. Methods (Phương thức)
-- Tương tự như trường, bạn cũng có thể phương thức bằng cú pháp dấu chấm (.). Tuy nhiên `access modifier` của phương thức phải là `public`. Truy cập phương thức theo công thức `<tên đối tượng>.<tên phương thức>();`
+- Tương tự như trường, bạn cũng có thể truy cập phương thức bằng cú pháp dấu chấm (.). Tuy nhiên `access modifier` của phương thức phải là `public`. Truy cập phương thức theo công thức `<tên đối tượng>.<tên phương thức>();`
 
 Ví dụ
 ```csharp
