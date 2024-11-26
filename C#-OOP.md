@@ -1,2 +1,3 @@
-OOP là lập trình hướng đối tượng (Object-Oriented Programming). Xem định nghĩa [tại đây](https://vi.wikipedia.org/wiki/L%E1%BA%ADp_tr%C3%ACnh_h%C6%B0%E1%BB%9Bng_%C4%91%E1%BB%91i_t%C6%B0%E1%BB%A3ng)
+OOP là lập trình hướng đối tượng (Object-Oriented Programming). Là mẫu lập trình dựa trên khái niệm "đối tượng", mà trong đó đối tượng chứa đựng cả dũ liệu và phương thức (xem chi tiết [tại đây](https://vi.wikipedia.org/wiki/L%E1%BA%ADp_tr%C3%ACnh_h%C6%B0%E1%BB%9Bng_%C4%91%E1%BB%91i_t%C6%B0%E1%BB%A3ng)).
+
 
