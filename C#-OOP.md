@@ -7,6 +7,8 @@ OOP là lập trình hướng đối tượng (Object-Oriented Programming). Là
 
 [3. Constructors (Các hàm khởi tạo)](https://github.com/unity-learn/basic-csharp-for-unity/wiki/Constructors-(C%C3%A1c-h%C3%A0m-kh%E1%BB%9Fi-t%E1%BA%A1o))
 
+[4. Access modifier (Phạm vi truy cập)](https://github.com/unityvn/basic-csharp-for-unity/wiki/Access-modifier-(Ph%E1%BA%A1m-vi-truy-c%E1%BA%ADp))
+
 
 [BACK](https://github.com/unity-learn/basic-csharp-for-unity)
 
