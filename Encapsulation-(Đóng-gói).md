@@ -17,3 +17,4 @@ class Person
 }
 ```
 - Từ ví dụ trên có thể thấy được rằng thuộc tính `Name` được liên kết với trường `name`. Phương thức `get` trả về giá trị biến `name` và `set` sẽ gán value cho biến `name`.
+- Lúc này ta có thể truy cập biến `name` thông qua thuộc tính `Name` vì phương thức truy cập của
