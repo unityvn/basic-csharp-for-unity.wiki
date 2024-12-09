@@ -81,3 +81,41 @@ class Program
   }
 ```
 Ví dụ trên cho thấy các class bên ngoài chỉ có thể `get` giá trị thông qua thuộc tính `Name` mà không thể `set` vì phương thức `set` đã bị `private`.
+
+- Như vậy tính đóng gói chính là việc giới hạn quyền truy cập giá trị của thuộc tính hoặc quyền gọi phương thức (có thể hiểu là che giấu dữ liệu). 
+
+## Ví dụ cho thấy sự linh hoạt
+
+- Khi ta muốn che dấu dữ liệu thì ta cần `private` các trường.
+```csharp
+class Person
+{
+  private string name; // field
+}
+```
+- Bên ngoài lớp có thể lấy được giá trị của trường nhưng không thay đổi được giá trị của trường
+```csharp
+class Person
+{
+  private string name; // field
+
+  public string Name   // property
+  {
+    get { return name; }   // get method
+    private set { name = value; }  // set method
+  }
+}
+```
+- Bên ngoài vừa có thể lấy được giá trị vừa có thể thay đổi giá trị của trường
+```csharp
+class Person
+{
+  private string name; // field
+
+  public string Name   // property
+  {
+    get { return name; }   // get method
+    set { name = value; }  // set method
+  }
+}
+```
