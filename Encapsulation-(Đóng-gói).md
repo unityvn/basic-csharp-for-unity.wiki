@@ -17,4 +17,28 @@ class Person
 }
 ```
 - Từ ví dụ trên có thể thấy được rằng thuộc tính `Name` được liên kết với trường `name`. Phương thức `get` trả về giá trị biến `name` và `set` sẽ gán value cho biến `name`.
-- Lúc này ta có thể truy cập biến `name` thông qua thuộc tính `Name` vì phương thức truy cập của
+- Lúc này ta có thể truy cập biến `name` thông qua thuộc tính `Name` vì thuộc tính này có phạm vi truy cập là `public`.
+
+- Ví dụ:
+
+```csharp
+class Person
+{
+  private string name; // field
+  public string Name   // property
+  {
+    get { return name; }
+    set { name = value; }
+  }
+}
+
+class Program
+{
+  static void Main(string[] args)
+  {
+    Person myObj = new Person();
+    myObj.Name = "VirtueSky";
+    Console.WriteLine(myObj.Name);
+  }
+}
+```
