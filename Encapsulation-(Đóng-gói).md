@@ -124,3 +124,8 @@ class Person
 - Đóng gói để có thể kiểm soát tốt hơn các thành viên lớp, không cho phép truy cập và thay đổi đổi giá trị của các trường trong lớp một cách tùy tiện (giảm khả năng làm hỏng mã)
 - Các trường có thể thiết lập chỉ đọc (nếu bạn chỉ sử dụng `get`) hoặc chỉ ghi (nếu bạn chỉ sử dụng `set`)
 - Tăng cường tính bảo mật cho mã
+
+
+||Previous page|Next page|
+|--------|---------|---------|
+|[OOP page](https://github.com/unity-learn/basic-csharp-for-unity/wiki/C%23-OOP)|[Access Modifiers](https://github.com/unityvn/basic-csharp-for-unity/wiki/Access-modifier-(Ph%E1%BA%A1m-vi-truy-c%E1%BA%ADp))|[Encapsulation](https://github.com/unityvn/basic-csharp-for-unity/wiki/Encapsulation-(%C4%90%C3%B3ng-g%C3%B3i))|
