@@ -42,3 +42,26 @@ class Program
   }
 }
 ```
+# 2. Automatic Properties (Short Hand)
+
+- C# cung cấp một cách để sử dụng các thuộc tính viết tắt/tư động, trong đó bạn không phải định nghĩa trường cho thuộc tính mà chỉ cần viết `get;` và `set;` bên trong thuộc tính.
+
+- Ví dụ:
+
+```csharp
+class Person
+{
+  public string Name  // property
+  { get; set; }
+}
+
+class Program
+{
+  static void Main(string[] args)
+  {
+    Person myObj = new Person();
+    myObj.Name = "VirtueSky";
+    Console.WriteLine(myObj.Name);
+  }
+}
+```
