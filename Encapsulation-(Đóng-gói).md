@@ -65,3 +65,19 @@ class Program
   }
 }
 ```
+
+3. Encapsulation (Đóng gói)
+
+- Thuộc tính giúp ngăn chặn việc truy cập trực tiếp đến các trường. Bạn có thể đọc hoặc ghi dữ liệu thông qua thuộc tính.
+
+- Ví dụ:
+
+```csharp
+  private string name; // field
+  public string Name   // property
+  {
+    get { return name; }
+    private set { name = value; }
+  }
+```
+Ví dụ trên cho thấy các class bên ngoài chỉ có thể `get` giá trị thông qua thuộc tính `Name` mà không thể `set` vì phương thức `set` đã bị `private`.
