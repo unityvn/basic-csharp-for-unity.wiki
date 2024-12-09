@@ -66,7 +66,7 @@ class Program
 }
 ```
 
-3. Encapsulation (Đóng gói)
+# 3. Encapsulation (Đóng gói)
 
 - Thuộc tính giúp ngăn chặn việc truy cập trực tiếp đến các trường. Bạn có thể đọc hoặc ghi dữ liệu thông qua thuộc tính.
 
@@ -84,7 +84,7 @@ Ví dụ trên cho thấy các class bên ngoài chỉ có thể `get` giá tr�
 
 - Như vậy tính đóng gói chính là việc giới hạn quyền truy cập giá trị của thuộc tính hoặc quyền gọi phương thức (có thể hiểu là che giấu dữ liệu). 
 
-## Ví dụ cho thấy sự linh hoạt
+## Sự linh hoạt trong việc cấp quyền truy cập
 
 - Khi ta muốn che dấu dữ liệu thì ta cần `private` các trường.
 ```csharp
@@ -119,3 +119,8 @@ class Person
   }
 }
 ```
+## Tại sao ta cần đóng gói?
+
+- Đóng gói để có thể kiểm soát tốt hơn các thành viên lớp, không cho phép truy cập và thay đổi đổi giá trị của các trường trong lớp một cách tùy tiện (giảm khả năng làm hỏng mã)
+- Các trường có thể thiết lập chỉ đọc (nếu bạn chỉ sử dụng `get`) hoặc chỉ ghi (nếu bạn chỉ sử dụng `set`)
+- Tăng cường tính bảo mật cho mã
